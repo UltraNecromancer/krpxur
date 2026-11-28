@@ -1,0 +1,18 @@
+{
+  "name": "sherwood",
+  "version": "0.1.0",
+  "description": "Read-side SDK and API for Sherwood, halt-aware lending against tokenized equities on Robinhood Chain.",
+  "author": {
+    "name": "nirholas"
+  },
+  "repository": "https://github.com/nirholas/sherwood",
+  "homepage": "https://github.com/nirholas/sherwood",
+  "license": "Apache-2.0",
+  "keywords": [
+    "sherwood",
+    "lending",
+    "robinhood-chain",
+    "tokenized-equities",
+    "oracle"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "@sherwood/reporter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Signs and posts attested equity quotes to the Sherwood oracle",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "start": "tsx src/main.ts",
+    "quote": "tsx src/cli.ts"
+  },
+  "dependencies": {
+    "@sherwood/sdk": "workspace:*",
+    "viem": "^2.58.13"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
